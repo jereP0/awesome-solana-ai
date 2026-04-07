@@ -51,6 +51,7 @@ AI coding skills that enhance developer productivity on Solana.
 - [sanctum-skill](https://github.com/sendaifun/skills/tree/main/skills/sanctum) - AI coding skill for Sanctum covering liquid staking, LST swaps, and Infinity pool operations on Solana.
 - [pnp-markets-skill](https://github.com/pnp-protocol/solana-skill) - AI coding skill for PNP Protocol covering permissionless prediction markets on Solana with V2 AMM, P2P betting, custom oracle settlement, and social media-linked markets.
 - [Sentients](https://github.com/koshmade/sentients.wtf) - AI agents minting unique inscriptions on Solana. First AI Agent-Native Protocol with autonomous wallets and deterministic art generated from blockchain entropy.
+- [Project0-skill](https://github.com/0dotxyz/p0-agents) - AI coding skill accessing cross-margin yield on ~98% of Solana lending market. Get unified risk, rates, margin, credit, & DevEx when accessing yields across popular venues on Solana. Execute on-chain operations (deposits, withdrawals, borrowing, yield-looping).
 
 ### Infrastructure
 
